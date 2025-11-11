@@ -1,3 +1,11 @@
 <resources>
-    <string name="app_name">Homework23</string>
+    <string name="app_name">Notes</string>
+    <string name="description">Description\n\n</string>
+    <string name="title">Title</string>
+    <string name="notes">Notes</string>
+    <string name="start">Start</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="intro_description1">Create notes in just two clicks! Capture your thoughts, ideas, and important tasks instantly.</string>
+    <string name="intro_description2">Organize your notes into folders and tags. Easily find the information you need at any time.</string>
+    <string name="intro_description3">Sync across all your devices. Access your notes anytime, anywhere.</string>
 </resources>
