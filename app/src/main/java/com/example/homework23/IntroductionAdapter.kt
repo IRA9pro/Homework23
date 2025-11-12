@@ -46,11 +46,10 @@ class IntroductionAdapter(
                 tvTitle.text = introModel.title
                 tvDescription.text = root.context.getString(introModel.description)
 
-//                val animationView = tvImage
-//                animationView.setAnimation(introModel.ImageID)
-//                animationView.playAnimation()
+                tvImage.setAnimation(introModel.Image)
+                tvImage.playAnimation()
 
-                Glide.with(root).asGif().load(introModel.ImageID).into(tvImage)
+//                Glide.with(root).asGif().load(introModel.Image).into(tvImage)
 
                 btnStart.setOnClickListener { onStart() }
                 btnSkip.setOnClickListener { onSkip(position) }

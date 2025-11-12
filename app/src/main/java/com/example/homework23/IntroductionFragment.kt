@@ -32,9 +32,9 @@ class IntroductionFragment : Fragment() {
 
     fun getList(): List<IntroductionModel> {
         return listOf(
-            IntroductionModel("Convenience", R.string.intro_description1, R.drawable.gif_intro1),
-            IntroductionModel("Organization", R.string.intro_description2, R.drawable.gif_intro2),
-            IntroductionModel("Synchronization", R.string.intro_description3, R.drawable.gif_intro3)
+            IntroductionModel("Convenience", R.string.intro_description1, "board_design_strategy.json"),
+            IntroductionModel("Organization", R.string.intro_description2, "cutting_board.json"),
+            IntroductionModel("Synchronization", R.string.intro_description3, "on_boarding_animation.json")
         )
     }
 
